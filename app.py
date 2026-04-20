@@ -335,6 +335,11 @@ def make_gradcam_heatmap(img_array, model, last_conv_layer_name, pred_index):
     )
     with tf.GradientTape() as tape:
         last_conv_layer_output, preds = grad_model(img_array)
+        
+        # In Keras 3, model.output might return a list containing the predictions tensor
+        if isinstance(preds, list):
+            preds = preds[0]
+            
         if pred_index is None:  # Should not happen if model_predict is called first
             pred_index = tf.argmax(preds[0])
         class_channel = preds[:, pred_index]
