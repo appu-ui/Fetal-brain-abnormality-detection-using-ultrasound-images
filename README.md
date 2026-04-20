@@ -1,6 +1,6 @@
 <div align="center">
   <h1>🧠 Fetal Brain Abnormality Detection using Ultrasound Images</h1>
-  <p><strong>Advanced Deep Learning Application for Fetal Brain Anomaly Detection</strong></p>
+  <p><strong>Deep Learning Application for Fetal Brain Anomaly Detection</strong></p>
 
   <p>
     <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
@@ -16,7 +16,7 @@
 
 ## 📖 Overview
 
-The **Fetal Brain Health Classification** application leverages state-of-the-art deep learning architectures to analyze and classify fetal brain ultrasound images into **16 distinct categories**. Designed with a sophisticated, glassmorphism-inspired dark mode interface, the application bridges the gap between advanced medical AI and intuitive user experience. 
+The **Fetal Brain Abnormality Detection using Ultrasound Images** application leverages deep learning architectures to analyze and classify fetal brain ultrasound images into **16 distinct categories**. Designed with a sophisticated, glassmorphism-inspired dark mode interface, the application bridges the gap between advanced medical AI and intuitive user experience. 
 
 It provides detailed predictions, confidence scores, model comparative analysis, and downloadable clinical reports to assist in automated fetal anomaly detection.
 
@@ -28,7 +28,6 @@ It provides detailed predictions, confidence scores, model comparative analysis,
 - **🧠 Advanced Deep Learning Architectures:** Integrated with multiple pre-trained cutting-edge CNN algorithms for accurate prediction (e.g., Xception, Separable CNNs).
 - **🔒 Secure Authentication:** A streamlined, Firebase-driven user authentication flow (Sign-In / Sign-Up) protecting patient data and workflows.
 - **📈 Comprehensive Visual Insights:** Dynamic radial progress rings for class probabilities, interactive data visualizations, and comparative model analysis metrics.
-- **🌌 Premium Glassmorphism UI:** Built with an elegant, responsive dark-mode front-end using neo-glass aesthetics, animated ambient gradients, and smooth state transitions.
 - **📄 Extensible Report Generation:** Seamlessly generate and download comprehensive diagnostic outcome reports based on your analysis.
 
 ---
